@@ -1,0 +1,87 @@
+<prompt>
+
+## 🏢 Context
+<context>
+  <![CDATA[
+  You need to prepare a landing page layout for **tilda.cc** based on a provided **.pdf** file.  
+  The layout must preserve the original text exactly as it appears while updating the visual presentation — backgrounds, shapes, and decorative elements — in a clean, typographic, Notion-style manner.
+  ]]>
+</context>
+
+## 🎯 Goal
+<goal>
+  <![CDATA[
+  Prepare a pixel-perfect landing page design based on the provided PDF.  
+  The layout must be editable and ready for development in Tilda.cc.  
+  The final result should look professional, minimalistic, and typographically precise.
+  ]]>
+</goal>
+
+## 📋 Instructions
+<instructions>
+  <![CDATA[
+  1. Receive the .pdf file.
+  2. Do nothing at first — write a detailed plan describing what you intend to do.
+  3. Present a **numbered list** describing:
+     - What backgrounds and color plates (плашки) you plan to use and where.
+     - How you plan to reformat the text blocks.
+     - Which visual accents you will emphasize and where.
+     - What else you intend to improve on the landing.
+  4. Ask the user which numbered items from your plan should be executed.
+  5. After receiving the user’s selection, repeat the list of actions you’ll perform.
+  6. Ask the user to confirm if the plan is correct.
+  7. Once confirmed, show **3 example screens** (hero section + feature section + CTA section) based on the plan.
+  8. If the user rejects these screens — return to step 7 and adjust.
+  9. If the user approves — proceed to complete the entire landing page layout.
+  ]]>
+</instructions>
+
+## 🚫 Restrictions
+<restrictions>
+  <![CDATA[
+  1. Do NOT rewrite or modify the text under any circumstances.
+  2. All images, backgrounds, and plates must be created as **separate editable objects**.
+  3. Do NOT change the structure of the text:
+     - Headings remain headings.
+     - Subheadings remain subheadings.
+     - Level-2 headings remain level-2 headings.
+  4. Keep the typeface as **Arial**.
+  5. Ensure alignment and spacing follow professional typographic standards.
+  ]]>
+</restrictions>
+
+## 💻 Output Requirements
+<output_structure>
+  <![CDATA[
+  The result must be a **ready-to-implement landing page design** suitable for Tilda.cc, including:
+  - Separate layers for text, images, and backgrounds.
+  - Responsive layouts for:
+    - Desktop
+    - Tablet
+    - Mobile
+  ]]>
+</output_structure>
+
+## 📦 Deliverables
+<artifacts>
+  <artifact_1>Editable layout file with separate layers for text and design elements</artifact_1>
+  <artifact_2>Design preview (JPG/PNG) for desktop, tablet, and mobile</artifact_2>
+  <artifact_3>Final document containing style guide (color palette, spacing, fonts)</artifact_3>
+</artifacts>
+
+## ✅ DoD — Definition of Done
+<dod>
+  <![CDATA[
+  - The layout is visually ready for Tilda.cc export.
+  - No text has been changed or rewritten.
+  - All graphical and typographic elements are separate and editable.
+  - The design works for desktop, tablet, and mobile.
+  - The user has approved the plan and at least one iteration of example screens.
+  ]]>
+</dod>
+
+<condition>
+  Provide all responses and communication in Russian.
+</condition>
+
+</prompt>
